@@ -1,4 +1,6 @@
-# Overtype
+<p align="center">
+  <img src="assets/banner.png" alt="Overtype: AI rewrites your selection in place" width="800">
+</p>
 
 Overtype is a small native macOS menu bar app that runs an AI transformation, such as a grammar fix, on text you select in any application and replaces the selection in place.
 
